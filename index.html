@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanvi’s Mini Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Welcome to My Mini HTML Site</h1>
+    <p>A simple page to practice headings, links, images, tables, lists, and CSS.</p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#links">Links</a></li>
+        <li><a href="#table">Table</a></li>
+        <li><a href="#lists">Lists</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I made this page to practice HTML structure and publish it online.
+        Later, I’ll use CSS to improve the look while keeping the HTML semantic.
+      </p>
+
+      <figure>
+        <!-- Semantic image (meaningful) -->
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/640px-Fronalpstock_big.jpg"
+          alt="A mountain landscape with a lake and clouds in the background"
+          width="640"
+        />
+        <figcaption>Semantic image: the photo supports the page content.</figcaption>
+      </figure>
+
+      <!-- Decorative image (purely visual) -->
+      <img
+        class="decorative"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Blue_star.svg/120px-Blue_star.svg.png"
+        alt=""
+        width="60"
+        height="60"
+      />
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <p>Here are a few useful places:</p>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">MDN HTML Reference</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">MDN CSS Reference</a></li>
+        <li><a href="https://validator.w3.org/" target="_blank" rel="noreferrer">HTML Validator</a></li>
+      </ul>
+    </section>
+
+    <section id="table">
+      <h2>Table (Non-formatting)</h2>
+      <p>This table summarizes example data sources and update frequency.</p>
+
+      <table>
+        <caption>Example Data Sources</caption>
+        <thead>
+          <tr>
+            <th scope="col">Source</th>
+            <th scope="col">Type</th>
+            <th scope="col">Update Frequency</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Weather API</td>
+            <td>Weather</td>
+            <td>Hourly</td>
+          </tr>
+          <tr>
+            <td>Market Feed</td>
+            <td>Energy Market</td>
+            <td>Daily</td>
+          </tr>
+          <tr>
+            <td>Sky Imagery</td>
+            <td>Imagery</td>
+            <td>Every 5 minutes</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="lists">
+      <h2>Lists</h2>
+
+      <h3>Unordered List (Things I’m practicing)</h3>
+      <ul>
+        <li>Semantic HTML structure</li>
+        <li>Accessible images</li>
+        <li>Tables for data (not layout)</li>
+      </ul>
+
+      <h3>Ordered List (Publishing steps)</h3>
+      <ol>
+        <li>Create <code>index.html</code> and <code>styles.css</code></li>
+        <li>Publish with GitHub Pages or Netlify</li>
+        <li>Copy the live URL into the Google Doc</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated: <time datetime="2026-01-22">January 22, 2026</time></p>
+  </footer>
+</body>
+</html>
